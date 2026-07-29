@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mokdong-coin-karaoke-note.maphoshirts.space/sitemap.xml
